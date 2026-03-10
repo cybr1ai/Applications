@@ -1,0 +1,4 @@
+pillow>=10.0.0
+pytesseract>=0.3.10
+# Optional: enables drag-and-drop support in Tkinter
+# tkinterdnd2>=0.3.0
